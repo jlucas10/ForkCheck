@@ -202,8 +202,15 @@ Track cost and latency per call in `llm_calls`.
 ### Sprint 0: Foundation
 
 - [ ] Monorepo: `/app` (Expo), `/api` (FastAPI), `/ingest` (Python), `/infra` (Terraform)
+  - [x] `/api` and `/app`
+  - [ ] `/ingest` and `/infra` (created in Sprint 1 with their first real files)
 - [ ] Supabase project with pgvector and full-text search
 - [ ] Auth0: native app, API with RBAC, `user` / `reviewer` / `admin`, first-login Action, Apple and Google sign-in
+  - [x] API with RBAC and permissions; roles `user` / `reviewer` / `admin`
+  - [x] First-login Action deployed (not yet confirmed by a real login)
+  - [ ] Native application and Google connection (needs dashboard setup)
+  - [ ] Sign in on a device and call `/me`
+  - [ ] Apple sign-in (needs Apple Developer account; required before App Store submission)
 - [ ] FastAPI skeleton on Railway or Render:
   - [x] Health check and settings (including Auth0 domain and audience)
   - [x] JWT validation (JWKS signature, `iss`, `aud`, expiry)
